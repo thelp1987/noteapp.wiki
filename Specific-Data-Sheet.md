@@ -1,7 +1,7 @@
 Not final version, is in order.
 
 Specific Data Sheet
-Project: Favendo Note App (Android)
+Project: Fav. Note App (Android)
 
 Basement for Development
 -	Android API LvL 23 Plattform
